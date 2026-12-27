@@ -1,7 +1,10 @@
 from fastapi import FastAPI
-from nicegui import ui
+from nicegui import run, ui
 from firebase_config import APP_STORAGE_SECRET
 import main  # noqa: F401 (@ui.page("/") register hota hai)
+
+# Vercel par process pool nahi ban sakta, is liye band kar diya
+run.setup = lambda: None
 
 app = FastAPI()
 
