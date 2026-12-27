@@ -1,0 +1,5 @@
+fastapi
+nicegui
+firebase-admin
+httpx
+python-dotenv
